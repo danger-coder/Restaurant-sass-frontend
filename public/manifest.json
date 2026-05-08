@@ -1,0 +1,43 @@
+{
+  "name": "Restaurant Manager",
+  "short_name": "RestroMgr",
+  "description": "Simple restaurant management for Kathmandu",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "en-NP",
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "View your restaurant dashboard"
+    },
+    {
+      "name": "Add Sale",
+      "url": "/sales",
+      "description": "Record today's sales"
+    },
+    {
+      "name": "P&L Report",
+      "url": "/reports",
+      "description": "View profit & loss report"
+    }
+  ]
+}
