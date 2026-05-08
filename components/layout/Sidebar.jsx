@@ -19,6 +19,7 @@ import {
   UtensilsCrossed,
   ClipboardList,
   MonitorSmartphone,
+  Inbox,
 } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 import { useLanguage } from '@/contexts/LanguageContext';
@@ -36,6 +37,7 @@ const navItems = [
   { href: '/staff', icon: UserCheck, labelKey: 'staff' },
   { href: '/deliveries', icon: Truck, labelKey: 'deliveries' },
   { href: '/team', icon: UserPlus, label: 'Team' },
+  { href: '/messages', icon: Inbox, label: 'Contact Messages' },
   { href: '/alerts', icon: MessageCircle, label: 'WhatsApp Alerts' },
   { href: '/subscription', icon: CreditCard, label: 'Subscription' },
 ];
